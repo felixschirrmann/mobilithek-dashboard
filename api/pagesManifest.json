@@ -1,1 +1,1 @@
-{"label":"Home","href":"/","children":{},"frontMatter":{"title":"Ladepunkte"},"isTemplated":false,"isPage":true}
+{"label":"Home","href":"/","children":{"status":{"label":"status","href":"/status","children":{},"frontMatter":{"title":"Status"},"isTemplated":false,"isPage":true}},"frontMatter":{"title":"Ladepunkte"},"isTemplated":false,"isPage":true}
