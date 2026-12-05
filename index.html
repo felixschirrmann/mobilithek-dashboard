@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<link rel="icon" href="/mobilithek-dashboard/favicon.ico" sizes="32x32" />
+		<link rel="icon" href="/mobilithek-dashboard/icon.svg" type="image/svg+xml" />
+		<link rel="apple-touch-icon" href="/mobilithek-dashboard/apple-touch-icon.png" />
+		<link rel="manifest" href="/mobilithek-dashboard/manifest.webmanifest" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<script>
+			try {
+				/** @type {'light' | 'dark' | 'system'} */
+				const savedTheme = localStorage.getItem('evidence-theme') ?? 'system';
+				const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+				const theme = savedTheme === 'system' ? (prefersDark ? 'dark' : 'light') : savedTheme;
+				document.documentElement.setAttribute('data-theme', theme);
+			} catch (e) {}
+		</script>
+		
+		<link href="/mobilithek-dashboard/_app/immutable/assets/0.DZya4_BF.css" rel="stylesheet">
+		<link href="/mobilithek-dashboard/_app/immutable/assets/VennDiagram.BCpuTJYF.css" rel="stylesheet">
+		<link rel="modulepreload" href="/mobilithek-dashboard/_app/immutable/entry/start.CcI0Zg18.js">
+		<link rel="modulepreload" href="/mobilithek-dashboard/_app/immutable/chunks/entry.th4pqa9X.js">
+		<link rel="modulepreload" href="/mobilithek-dashboard/_app/immutable/chunks/scheduler.D5l_Oc7c.js">
+		<link rel="modulepreload" href="/mobilithek-dashboard/_app/immutable/entry/app.BX_IsRgk.js">
+		<link rel="modulepreload" href="/mobilithek-dashboard/_app/immutable/chunks/preload-helper.U_eiZS-g.js">
+		<link rel="modulepreload" href="/mobilithek-dashboard/_app/immutable/chunks/index.Cx_HDSn8.js">
+		<link rel="modulepreload" href="/mobilithek-dashboard/_app/immutable/nodes/0.I5C740El.js">
+		<link rel="modulepreload" href="/mobilithek-dashboard/_app/immutable/chunks/index.rV6zwFgL.js">
+		<link rel="modulepreload" href="/mobilithek-dashboard/_app/immutable/chunks/VennDiagram.svelte_svelte_type_style_lang.CBBnZJVg.js">
+		<link rel="modulepreload" href="/mobilithek-dashboard/_app/immutable/chunks/setTrackProxy.DjIbdjlZ.js">
+		<link rel="modulepreload" href="/mobilithek-dashboard/_app/immutable/chunks/stores.BdDlSwZ5.js">
+		<link rel="modulepreload" href="/mobilithek-dashboard/_app/immutable/chunks/index.BStyYaO5.js">
+		<link rel="modulepreload" href="/mobilithek-dashboard/_app/immutable/chunks/AccordionItem.DofX4nF3.js">
+		<link rel="modulepreload" href="/mobilithek-dashboard/_app/immutable/chunks/checkRequiredProps.o_C_V3S5.js">
+		<link rel="modulepreload" href="/mobilithek-dashboard/_app/immutable/nodes/4.Cf7giKPY.js"><title>Ladepunkte</title><!-- HEAD_svelte-2igo1p_START --> <meta property="og:title" content="Ladepunkte"> <meta name="twitter:title" content="Ladepunkte"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:site" content="@evidence_dev"> <!-- HEAD_svelte-2igo1p_END -->
+	</head>
+	<body>
+		<script>
+			
+		</script>
+		<div>
+			<!-- SvelteKit Hydrated Content -->
+			    <div class="z-[1] fixed right-0 bottom-0 mx-10 my-6 w-80"></div> <div data-sveltekit-preload-data="hover" class="antialiased"> <header class="fixed w-full top-0 z-40 flex h-12 shrink-0 justify-start items-center gap-x-4 border-b border-base-300/50 bg-base-100/90 backdrop-blur print:hidden"><div class="max-w-full mx-auto px-5 sm:px-6 md:px-12 flex flex-1 items-center justify-between" style="max-width:undefinedpx;"><a href="/mobilithek-dashboard/" class="block text-sm font-bold text-base-content">Mobilithek Ladeinfrastruktur</a> <div class="flex gap-2 text-sm items-center"> <div class="flex gap-2 items-center">   </div> <div class="relative"> <button type="button" tabindex="0" aria-controls="s5I2XC9_rS" aria-expanded="false" data-state="closed" id="RHLaKBQAsj" data-melt-dropdown-menu-trigger="" data-menu-trigger="" class="inline-flex items-center justify-center font-medium whitespace-nowrap transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-base-content-muted disabled:pointer-events-none disabled:opacity-50 hover:text-base-content h-8 rounded-md text-xs px-1 hover:bg-base-200 shadow-base-200" aria-label="Menu" data-button-root=""><svg class="h-6 w-6" width="100%" height="100%" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg"><path stroke="none" d="M0 0h24v24H0z" fill="none"></path><path d="M5 12m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0"></path><path d="M12 12m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0"></path><path d="M19 12m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0"></path></svg></button> </div></div></div></header> <div class="max-w-full print:w-[650px] print:md:w-[841px] mx-auto print:md:px-0 print:px-0 px-6 sm:px-8 md:px-12 flex justify-start" style="max-width:undefinedpx;"> <main class=" mt-16 sm:mt-[74px] flex-grow overflow-x-hidden print:px-0 print:mt-8"> <article id="evidence-main-article" class="select-text markdown pb-10">  <h1 class="title">Ladepunkte</h1>    <div class="over-container svelte-1p12lev"> </div> <div class="over-container svelte-1p12lev"> </div> <div class="over-container svelte-1p12lev"> </div> <div class="over-container svelte-1p12lev"> </div> <div class="over-container svelte-1p12lev"> </div> <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">  <div class="inline-block font-sans pt-2 pb-3 pl-0 mr-3 items-center align-top" style="
+        min-width: 18%;
+        max-width: none;
+		"><p class="text-sm align-top leading-none">Ladepunkte </p> <div class="relative text-xl font-medium mt-1.5">   <span style="color: ">194,422 </span>    <div class="inline-block align-baseline" style="width: 50px; height: 15px;"><!-- HTML_TAG_START --><svg width="50" height="15" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" baseProfile="full" viewBox="0 0 50 15">
+<rect width="50" height="15" x="0" y="0" fill="none"></rect>
+<path d="M0 13.5L50 13.5" fill="none" pointer-events="visible" stroke="#d6d6d6" stroke-width="0.75" stroke-linecap="round" class="zr4-cls-16"></path>
+<g clip-path="url(#zr4-c0)">
+<path d="M1 13.1L7.8 13.1L14.7 1L21.6 1L28.4 1L35.3 1L42.2 1L49 1L49 13.1L42.2 13.1L35.3 13.1L28.4 13.1L21.6 13.1L14.7 13.1L7.8 13.1L1 13.1Z" fill="#d6d6d6" fill-opacity="0.7" class="zr4-cls-18"></path>
+<path d="M1 13.1L7.8 13.1L14.7 1L21.6 1L28.4 1L35.3 1L42.2 1L49 1" fill="none" pointer-events="visible" stroke="#717171" stroke-linejoin="bevel" class="zr4-cls-19"></path>
+</g>
+<path d="M-5 -5l10 0l0 10l-10 0Z" transform="translate(5 5)" fill="rgb(0,0,0)" fill-opacity="0" stroke="#ccc" stroke-width="0" class="zr4-cls-16"></path>
+<defs >
+<clipPath id="zr4-c0">
+<path d="M-1 -0.5l52 0l0 16l-52 0Z" fill="#000" class="zr4-cls-17"></path>
+</clipPath>
+</defs>
+<style ><![CDATA[
+.zr4-cls-16:hover {
+pointer-events:none;
+}
+.zr4-cls-17:hover {
+cursor:pointer;
+fill:rgba(0,0,0,1);
+}
+.zr4-cls-18:hover {
+cursor:pointer;
+fill:rgba(235,235,235,1);
+}
+.zr4-cls-19:hover {
+cursor:pointer;
+}
+
+]]>
+
+</style>
+</svg><!-- HTML_TAG_END --></div></div> <p class="text-xs font-sans mt-1">   <span class="m-0 text-xs font-ui inline-block rounded-md text-positive"><span style="text-align: right;"><span class="font-[system-ui]"><!-- HTML_TAG_START -->&#9650;<!-- HTML_TAG_END --></span> <span>+0.13%</span> <span>zum Vortag</span></span></span></p></div>   <div class="inline-block font-sans pt-2 pb-3 pl-0 mr-3 items-center align-top" style="
+        min-width: 18%;
+        max-width: none;
+		"><p class="text-sm align-top leading-none">Ladeleistung (GW) </p> <div class="relative text-xl font-medium mt-1.5">   <span style="color: ">14.96 </span>    <div class="inline-block align-baseline" style="width: 50px; height: 15px;"><!-- HTML_TAG_START --><svg width="50" height="15" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" baseProfile="full" viewBox="0 0 50 15">
+<rect width="50" height="15" x="0" y="0" fill="none"></rect>
+<path d="M0 13.5L50 13.5" fill="none" pointer-events="visible" stroke="#d6d6d6" stroke-width="0.75" stroke-linecap="round" class="zr5-cls-20"></path>
+<g clip-path="url(#zr5-c0)">
+<path d="M1 12.8L7.8 12.8L14.7 2.2L21.6 2.2L28.4 2.2L35.3 2.2L42.2 2.2L49 2.2L49 12.9L42.2 12.9L35.3 12.9L28.4 12.9L21.6 12.9L14.7 12.9L7.8 12.9L1 12.9Z" fill="#d6d6d6" fill-opacity="0.7" class="zr5-cls-22"></path>
+<path d="M1 12.8L7.8 12.8L14.7 2.2L21.6 2.2L28.4 2.2L35.3 2.2L42.2 2.2L49 2.2" fill="none" pointer-events="visible" stroke="#717171" stroke-linejoin="bevel" class="zr5-cls-23"></path>
+</g>
+<path d="M-5 -5l10 0l0 10l-10 0Z" transform="translate(5 5)" fill="rgb(0,0,0)" fill-opacity="0" stroke="#ccc" stroke-width="0" class="zr5-cls-20"></path>
+<defs >
+<clipPath id="zr5-c0">
+<path d="M-1 -0.5l52 0l0 16l-52 0Z" fill="#000" class="zr5-cls-21"></path>
+</clipPath>
+</defs>
+<style ><![CDATA[
+.zr5-cls-20:hover {
+pointer-events:none;
+}
+.zr5-cls-21:hover {
+cursor:pointer;
+fill:rgba(0,0,0,1);
+}
+.zr5-cls-22:hover {
+cursor:pointer;
+fill:rgba(235,235,235,1);
+}
+.zr5-cls-23:hover {
+cursor:pointer;
+}
+
+]]>
+
+</style>
+</svg><!-- HTML_TAG_END --></div></div> <p class="text-xs font-sans mt-1">   <span class="m-0 text-xs font-ui inline-block rounded-md text-positive"><span style="text-align: right;"><span class="font-[system-ui]"><!-- HTML_TAG_START -->&#9650;<!-- HTML_TAG_END --></span> <span>+0.14%</span> <span>zum Vortag</span></span></span></p></div>   <div class="inline-block font-sans pt-2 pb-3 pl-0 mr-3 items-center align-top" style="
+        min-width: 18%;
+        max-width: none;
+		"><p class="text-sm align-top leading-none">Mittlere Ladeleistung je Ladepunkt (kW) </p> <div class="relative text-xl font-medium mt-1.5">   <span style="color: ">80.5 </span>    <div class="inline-block align-baseline" style="width: 50px; height: 15px;"><!-- HTML_TAG_START --><svg width="50" height="15" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" baseProfile="full" viewBox="0 0 50 15">
+<rect width="50" height="15" x="0" y="0" fill="none"></rect>
+<path d="M0 15.5L50 15.5" fill="none" pointer-events="visible" stroke="#d6d6d6" stroke-width="0.75" stroke-linecap="round" class="zr6-cls-24"></path>
+<g clip-path="url(#zr6-c0)">
+<path d="M1 3.1L7.8 1.9L14.7 3L21.6 3L28.4 2.9L35.3 2.9L42.2 2.9L49 2.9L49 15L42.2 15L35.3 15L28.4 15L21.6 15L14.7 15L7.8 15L1 15Z" fill="#d6d6d6" fill-opacity="0.7" class="zr6-cls-26"></path>
+<path d="M1 3.1L7.8 1.9L14.7 3L21.6 3L28.4 2.9L35.3 2.9L42.2 2.9L49 2.9" fill="none" pointer-events="visible" stroke="#717171" stroke-linejoin="bevel" class="zr6-cls-27"></path>
+</g>
+<path d="M-5 -5l10 0l0 10l-10 0Z" transform="translate(5 5)" fill="rgb(0,0,0)" fill-opacity="0" stroke="#ccc" stroke-width="0" class="zr6-cls-24"></path>
+<defs >
+<clipPath id="zr6-c0">
+<path d="M-1 -0.5l52 0l0 16l-52 0Z" fill="#000" class="zr6-cls-25"></path>
+</clipPath>
+</defs>
+<style ><![CDATA[
+.zr6-cls-24:hover {
+pointer-events:none;
+}
+.zr6-cls-25:hover {
+cursor:pointer;
+fill:rgba(0,0,0,1);
+}
+.zr6-cls-26:hover {
+cursor:pointer;
+fill:rgba(235,235,235,1);
+}
+.zr6-cls-27:hover {
+cursor:pointer;
+}
+
+]]>
+
+</style>
+</svg><!-- HTML_TAG_END --></div></div> <p class="text-xs font-sans mt-1">   <span class="m-0 text-xs font-ui inline-block rounded-md text-negative"><span style="text-align: right;"><span class="font-[system-ui]"><!-- HTML_TAG_START -->&#9660;<!-- HTML_TAG_END --></span> <span>-0.00%</span> <span>zum Vortag</span></span></span></p></div>   <div class="inline-block font-sans pt-2 pb-3 pl-0 mr-3 items-center align-top" style="
+        min-width: 18%;
+        max-width: none;
+		"><p class="text-sm align-top leading-none">Median Ladeleistung je Ladepunkt (kW) </p> <div class="relative text-xl font-medium mt-1.5">   <span style="color: ">22.0 </span>    <div class="inline-block align-baseline" style="width: 50px; height: 15px;"><!-- HTML_TAG_START --><svg width="50" height="15" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" baseProfile="full" viewBox="0 0 50 15">
+<rect width="50" height="15" x="0" y="0" fill="none"></rect>
+<path d="M0 15.5L50 15.5" fill="none" pointer-events="visible" stroke="#d6d6d6" stroke-width="0.75" stroke-linecap="round" class="zr7-cls-28"></path>
+<g clip-path="url(#zr7-c0)">
+<path d="M1 1.8L7.8 1.8L14.7 1.8L21.6 1.8L28.4 1.8L35.3 1.8L42.2 1.8L49 1.8L49 15L42.2 15L35.3 15L28.4 15L21.6 15L14.7 15L7.8 15L1 15Z" fill="#d6d6d6" fill-opacity="0.7" class="zr7-cls-30"></path>
+<path d="M1 1.8L7.8 1.8L14.7 1.8L21.6 1.8L28.4 1.8L35.3 1.8L42.2 1.8L49 1.8" fill="none" pointer-events="visible" stroke="#717171" stroke-linejoin="bevel" class="zr7-cls-31"></path>
+</g>
+<path d="M-5 -5l10 0l0 10l-10 0Z" transform="translate(5 5)" fill="rgb(0,0,0)" fill-opacity="0" stroke="#ccc" stroke-width="0" class="zr7-cls-28"></path>
+<defs >
+<clipPath id="zr7-c0">
+<path d="M-1 -0.5l52 0l0 16l-52 0Z" fill="#000" class="zr7-cls-29"></path>
+</clipPath>
+</defs>
+<style ><![CDATA[
+.zr7-cls-28:hover {
+pointer-events:none;
+}
+.zr7-cls-29:hover {
+cursor:pointer;
+fill:rgba(0,0,0,1);
+}
+.zr7-cls-30:hover {
+cursor:pointer;
+fill:rgba(235,235,235,1);
+}
+.zr7-cls-31:hover {
+cursor:pointer;
+}
+
+]]>
+
+</style>
+</svg><!-- HTML_TAG_END --></div></div> <p class="text-xs font-sans mt-1">   <span class="m-0 text-xs font-ui inline-block rounded-md text-base-content-muted"><span style="text-align: right;"><span class="font-[system-ui]"><!-- HTML_TAG_START -->—<!-- HTML_TAG_END --></span> <span>+0.00%</span> <span>zum Vortag</span></span></span></p></div></div> <div class="over-container svelte-1p12lev"> </div> <div class="over-container svelte-1p12lev"> </div> <div class="over-container svelte-1p12lev"> </div> <div class="flex flex-wrap gap-x-8 gap-y-2 items-end rounded-lg border border-base-300 bg-base-200 px-4 py-2 my-4"><div class="contents print:hidden"><div class="inline-block overflow-scroll no-scrollbar align-bottom w-fit max-w-full flex-col mt-0.5 mb-3 ml-0 mr-2"><span class="text-xs font-medium text-base-content block mb-0.5">Ladepunktart </span> <div class="inline-flex rounded-md shadow-sm overflow-auto border border-base-300 no-scrollbar h-8 mb-1" role="group"> <button type="button" class="flex-none py-1 font-medium px-3 text-xs truncate border-r last:border-none border-base-300 hover:bg-base-200 focus:z-10 focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-base-300 z-10 bg-base-200 text-primary">Gesamt</button><button type="button" class="flex-none py-1 font-medium px-3 text-xs truncate border-r last:border-none border-base-300 hover:bg-base-200 focus:z-10 focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-base-300 z-0 bg-base-100">NLP</button><button type="button" class="flex-none py-1 font-medium px-3 text-xs truncate border-r last:border-none border-base-300 hover:bg-base-200 focus:z-10 focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-base-300 z-0 bg-base-100">SLP</button><button type="button" class="flex-none py-1 font-medium px-3 text-xs truncate border-r last:border-none border-base-300 hover:bg-base-200 focus:z-10 focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-base-300 z-0 bg-base-100">HPC</button> </div></div></div> <div class="contents print:hidden"><div class="inline-block overflow-scroll no-scrollbar align-bottom w-fit max-w-full flex-col mt-0.5 mb-3 ml-0 mr-2"><span class="text-xs font-medium text-base-content block mb-0.5">Kennzahl </span> <div class="inline-flex rounded-md shadow-sm overflow-auto border border-base-300 no-scrollbar h-8 mb-1" role="group"> <button type="button" class="flex-none py-1 font-medium px-3 text-xs truncate border-r last:border-none border-base-300 hover:bg-base-200 focus:z-10 focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-base-300 z-0 bg-base-100">Ladeleistung</button><button type="button" class="flex-none py-1 font-medium px-3 text-xs truncate border-r last:border-none border-base-300 hover:bg-base-200 focus:z-10 focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-base-300 z-10 bg-base-200 text-primary">Anzahl</button> </div></div></div> <div class="contents print:hidden"><div class="inline-block overflow-scroll no-scrollbar align-bottom w-fit max-w-full flex-col mt-0.5 mb-3 ml-0 mr-2"><span class="text-xs font-medium text-base-content block mb-0.5">Metrik </span> <div class="inline-flex rounded-md shadow-sm overflow-auto border border-base-300 no-scrollbar h-8 mb-1" role="group"> <button type="button" class="flex-none py-1 font-medium px-3 text-xs truncate border-r last:border-none border-base-300 hover:bg-base-200 focus:z-10 focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-base-300 z-10 bg-base-200 text-primary">absolut</button><button type="button" class="flex-none py-1 font-medium px-3 text-xs truncate border-r last:border-none border-base-300 hover:bg-base-200 focus:z-10 focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-base-300 z-0 bg-base-100">anteilig</button> </div></div></div></div> <div class="over-container svelte-1p12lev"> </div> <div class="over-container svelte-1p12lev"> </div> <div class="over-container svelte-1p12lev"> </div> <div class="grid grid-cols-1 sm:grid-cols-2 gap-4"><div> <div role="none" class="chart-container mt-2 mb-3 svelte-19r8f8"><div role="status" class="animate-pulse"><span class="sr-only" data-svelte-h="svelte-1wtojot">Loading...</span> <div class="bg-base-100 rounded-md max-w-[100%]" style="height:291px; margin-top: 15px; margin-bottom: 31px;"></div></div>   </div> </div>     <div role="none" class="chart-container mt-2 mb-3 svelte-19r8f8"><div role="status" class="animate-pulse"><span class="sr-only" data-svelte-h="svelte-1wtojot">Loading...</span> <div class="bg-base-100 rounded-md max-w-[100%]" style="height:241px; margin-top: 15px; margin-bottom: 31px;"></div></div>  <div class="chart-footer svelte-19r8f8"> </div> </div> </div> <p class="text-xs text-base-content-muted mt-4" data-svelte-h="svelte-1v4p1g1">NLP bis 22 kW, SLP über 22 bis 149 kW, HPC ab 150 kW. Ladepunkte ohne Leistungsangabe zählen nur in Gesamt.
+Daten: Mobilithek, Stand des letzten Exports.</p></article></main> </div></div>  
+			<script type="application/json" data-sveltekit-fetched data-url="/mobilithek-dashboard/api/customFormattingSettings.json/GET.json">{"status":200,"statusText":"","headers":{},"body":"{\"customFormattingSettings\":{\"version\":\"1.0\",\"customFormats\":[]}}"}</script>
+			<script type="application/json" data-sveltekit-fetched data-url="/mobilithek-dashboard/api///evidencemeta.json">{"status":200,"statusText":"","headers":{},"body":"{\"queries\":[{\"id\":\"kpi\",\"compiledQueryString\":\"-- Kennzahl-Kacheln: Verlauf je Tag (Gesamt), neuester Tag zuerst, Veränderung zum Vortag\\nselect\\n    kennzahl, statistik, datum, wert,\\n    wert / lag(wert) over (partition by kennzahl, statistik order by datum) - 1 as veraenderung\\nfrom mobilithek.v_ladepunkt\\nwhere zeitraum = 'Tag' and ladepunktart = 'Gesamt' and metrik = 'absolut'\\norder by datum desc\",\"inputQueryString\":\"-- Kennzahl-Kacheln: Verlauf je Tag (Gesamt), neuester Tag zuerst, Veränderung zum Vortag\\nselect\\n    kennzahl, statistik, datum, wert,\\n    wert / lag(wert) over (partition by kennzahl, statistik order by datum) - 1 as veraenderung\\nfrom mobilithek.v_ladepunkt\\nwhere zeitraum = 'Tag' and ladepunktart = 'Gesamt' and metrik = 'absolut'\\norder by datum desc\",\"compiled\":false,\"inline\":true},{\"id\":\"kpi_anzahl\",\"compiledQueryString\":\"select * from (-- Kennzahl-Kacheln: Verlauf je Tag (Gesamt), neuester Tag zuerst, Veränderung zum Vortag\\nselect\\n    kennzahl, statistik, datum, wert,\\n    wert / lag(wert) over (partition by kennzahl, statistik order by datum) - 1 as veraenderung\\nfrom mobilithek.v_ladepunkt\\nwhere zeitraum = 'Tag' and ladepunktart = 'Gesamt' and metrik = 'absolut'\\norder by datum desc) where kennzahl = 'Anzahl' and statistik = 'Summe' order by datum desc\",\"inputQueryString\":\"select * from ${kpi} where kennzahl = 'Anzahl' and statistik = 'Summe' order by datum desc\",\"compiled\":true,\"inline\":true},{\"id\":\"kpi_leistung\",\"compiledQueryString\":\"select datum, wert / 1e6 as wert, veraenderung\\nfrom (-- Kennzahl-Kacheln: Verlauf je Tag (Gesamt), neuester Tag zuerst, Veränderung zum Vortag\\nselect\\n    kennzahl, statistik, datum, wert,\\n    wert / lag(wert) over (partition by kennzahl, statistik order by datum) - 1 as veraenderung\\nfrom mobilithek.v_ladepunkt\\nwhere zeitraum = 'Tag' and ladepunktart = 'Gesamt' and metrik = 'absolut'\\norder by datum desc) where kennzahl = 'Ladeleistung' and statistik = 'Summe' order by datum desc\",\"inputQueryString\":\"select datum, wert / 1e6 as wert, veraenderung\\nfrom ${kpi} where kennzahl = 'Ladeleistung' and statistik = 'Summe' order by datum desc\",\"compiled\":true,\"inline\":true},{\"id\":\"kpi_leistung_mittel\",\"compiledQueryString\":\"select * from (-- Kennzahl-Kacheln: Verlauf je Tag (Gesamt), neuester Tag zuerst, Veränderung zum Vortag\\nselect\\n    kennzahl, statistik, datum, wert,\\n    wert / lag(wert) over (partition by kennzahl, statistik order by datum) - 1 as veraenderung\\nfrom mobilithek.v_ladepunkt\\nwhere zeitraum = 'Tag' and ladepunktart = 'Gesamt' and metrik = 'absolut'\\norder by datum desc) where kennzahl = 'Ladeleistung' and statistik = 'Mittel je Ladepunkt' order by datum desc\",\"inputQueryString\":\"select * from ${kpi} where kennzahl = 'Ladeleistung' and statistik = 'Mittel je Ladepunkt' order by datum desc\",\"compiled\":true,\"inline\":true},{\"id\":\"kpi_leistung_median\",\"compiledQueryString\":\"select * from (-- Kennzahl-Kacheln: Verlauf je Tag (Gesamt), neuester Tag zuerst, Veränderung zum Vortag\\nselect\\n    kennzahl, statistik, datum, wert,\\n    wert / lag(wert) over (partition by kennzahl, statistik order by datum) - 1 as veraenderung\\nfrom mobilithek.v_ladepunkt\\nwhere zeitraum = 'Tag' and ladepunktart = 'Gesamt' and metrik = 'absolut'\\norder by datum desc) where kennzahl = 'Ladeleistung' and statistik = 'Median je Ladepunkt' order by datum desc\",\"inputQueryString\":\"select * from ${kpi} where kennzahl = 'Ladeleistung' and statistik = 'Median je Ladepunkt' order by datum desc\",\"compiled\":true,\"inline\":true},{\"id\":\"opt_ladepunktart\",\"compiledQueryString\":\"select ladepunktart, min(ladepunktart_sort) as sort\\nfrom mobilithek.v_ladepunkt\\ngroup by ladepunktart\",\"inputQueryString\":\"select ladepunktart, min(ladepunktart_sort) as sort\\nfrom mobilithek.v_ladepunkt\\ngroup by ladepunktart\",\"compiled\":false,\"inline\":true},{\"id\":\"opt_kennzahl\",\"compiledQueryString\":\"select distinct kennzahl from mobilithek.v_ladepunkt\",\"inputQueryString\":\"select distinct kennzahl from mobilithek.v_ladepunkt\",\"compiled\":false,\"inline\":true},{\"id\":\"opt_metrik\",\"compiledQueryString\":\"select distinct metrik from mobilithek.v_ladepunkt\",\"inputQueryString\":\"select distinct metrik from mobilithek.v_ladepunkt\",\"compiled\":false,\"inline\":true},{\"id\":\"auswahl\",\"compiledQueryString\":\"select *\\nfrom mobilithek.v_ladepunkt\\nwhere ladepunktart = '${inputs.ladepunktart}'\\n  and kennzahl     = '${inputs.kennzahl}'\\n  and metrik       = '${inputs.metrik}'\\n  and statistik    = 'Summe'\",\"inputQueryString\":\"select *\\nfrom mobilithek.v_ladepunkt\\nwhere ladepunktart = '${inputs.ladepunktart}'\\n  and kennzahl     = '${inputs.kennzahl}'\\n  and metrik       = '${inputs.metrik}'\\n  and statistik    = 'Summe'\",\"compiled\":false,\"inline\":true},{\"id\":\"verlauf\",\"compiledQueryString\":\"select datum, wert, einheit from (select *\\nfrom mobilithek.v_ladepunkt\\nwhere ladepunktart = '${inputs.ladepunktart}'\\n  and kennzahl     = '${inputs.kennzahl}'\\n  and metrik       = '${inputs.metrik}'\\n  and statistik    = 'Summe') where zeitraum = 'Tag' order by datum\",\"inputQueryString\":\"select datum, wert, einheit from ${auswahl} where zeitraum = 'Tag' order by datum\",\"compiled\":true,\"inline\":true},{\"id\":\"ring\",\"compiledQueryString\":\"-- Aufteilung nach Ladepunktart (Summe, absolut; Anteile rechnet der Ring); bei Anzahl Rest = ohne Leistungsangabe\\nwith s as (\\n    select ladepunktart, wert, ladepunktart_sort\\n    from mobilithek.v_ladepunkt\\n    where zeitraum = 'Gesamt'\\n      and kennzahl = '${inputs.kennzahl}' and metrik = 'absolut' and statistik = 'Summe'\\n)\\nselect ladepunktart as name, wert as value, ladepunktart_sort as sort from s where ladepunktart \u003C> 'Gesamt'\\nunion all\\nselect 'ohne Leistungsangabe', max(wert) filter (ladepunktart = 'Gesamt') - sum(wert) filter (ladepunktart \u003C> 'Gesamt'), 9\\nfrom s\\nhaving max(wert) filter (ladepunktart = 'Gesamt') - sum(wert) filter (ladepunktart \u003C> 'Gesamt') > 0.5\\norder by sort\",\"inputQueryString\":\"-- Aufteilung nach Ladepunktart (Summe, absolut; Anteile rechnet der Ring); bei Anzahl Rest = ohne Leistungsangabe\\nwith s as (\\n    select ladepunktart, wert, ladepunktart_sort\\n    from mobilithek.v_ladepunkt\\n    where zeitraum = 'Gesamt'\\n      and kennzahl = '${inputs.kennzahl}' and metrik = 'absolut' and statistik = 'Summe'\\n)\\nselect ladepunktart as name, wert as value, ladepunktart_sort as sort from s where ladepunktart \u003C> 'Gesamt'\\nunion all\\nselect 'ohne Leistungsangabe', max(wert) filter (ladepunktart = 'Gesamt') - sum(wert) filter (ladepunktart \u003C> 'Gesamt'), 9\\nfrom s\\nhaving max(wert) filter (ladepunktart = 'Gesamt') - sum(wert) filter (ladepunktart \u003C> 'Gesamt') > 0.5\\norder by sort\",\"compiled\":false,\"inline\":true}]}"}</script>
+			<script type="application/json" data-sveltekit-fetched data-url="/mobilithek-dashboard/api/pagesManifest.json">{"status":200,"statusText":"","headers":{},"body":"{\"label\":\"Home\",\"href\":\"/\",\"children\":{},\"frontMatter\":{\"title\":\"Ladepunkte\"},\"isTemplated\":false,\"isPage\":true}"}</script>
+			<script>
+				{
+					__sveltekit_6htw9m = {
+						base: "/mobilithek-dashboard",
+						assets: "/mobilithek-dashboard"
+					};
+
+					const element = document.currentScript.parentElement;
+
+					const data = [null,null];
+
+					Promise.all([
+						import("/mobilithek-dashboard/_app/immutable/entry/start.CcI0Zg18.js"),
+						import("/mobilithek-dashboard/_app/immutable/entry/app.BX_IsRgk.js")
+					]).then(([kit, app]) => {
+						kit.start(app, element, {
+							node_ids: [0, 4],
+							data,
+							form: null,
+							error: null
+						});
+					});
+				}
+			</script>
+		
+
+			<!-- SplashScreen -->
+			<div
+				aria-disabled
+				id="__evidence_project_splash"
+				data-test-id="__evidence_project_splash"
+				style="visibility: hidden"
+			>
+				<svg width="100" height="100" viewBox="-8 -8 588 588" xmlns="http://www.w3.org/2000/svg">
+					<path
+						d="M7.19462e-05 74.3583C109.309 74.3583 195.795 86.2578 286.834 37.825C377.872 -10.6077 466.416 1.29174 573.667 1.29175L573.667 126.549C466.416 126.549 377.373 114.91 286.834 163.082C196.294 211.254 109.309 199.615 6.11417e-05 199.615L7.19462e-05 74.3583Z"
+						class="draw-path"
+					/>
+					<path
+						d="M573.669 499.31C464.36 499.31 377.874 487.411 286.835 535.843C195.797 584.276 107.252 572.377 0.0014801 572.377V447.12C107.252 447.12 196.295 458.758 286.835 410.586C377.375 362.415 464.36 374.053 573.669 374.053V499.31Z"
+						class="draw-path"
+					/>
+					<path
+						d="M452.896 186.499C395.028 187.686 341.581 194.947 286.835 224.074C211.396 264.212 136.995 262.826 52.2355 261.247C35.2696 260.931 17.8887 260.608 0.0014801 260.608V385.865C18.1032 385.865 35.6721 386.204 52.81 386.534C137.212 388.162 211.162 389.589 286.835 349.331C341.838 320.07 395.18 312.831 452.896 311.685V186.499Z"
+						class="draw-path"
+					/>
+				</svg>
+			</div>
+		</div>
+	</body>
+</html>
+
+<style>
+	#__evidence_project_splash {
+		position: fixed;
+		top: 0;
+		left: 0;
+		width: 100vw;
+		height: 100vh;
+		background-color: #ffffff;
+		display: flex;
+		justify-content: center;
+		align-items: center;
+		z-index: 9999;
+	}
+
+	[data-theme='dark'] #__evidence_project_splash {
+		background-color: #000000;
+	}
+
+	.draw-path {
+		fill: #000000;
+		animation: blinking-logo 2s;
+		animation-fill-mode: both;
+		animation-iteration-count: infinite;
+		animation-timing-function: ease-in-out;
+	}
+
+	[data-theme='dark'] .draw-path {
+		fill: #ffffff;
+	}
+
+	@keyframes blinking-logo {
+		0% {
+			fill-opacity: 1;
+		}
+		50% {
+			fill-opacity: 0.2;
+		}
+		100% {
+			fill-opacity: 1;
+		}
+	}
+</style>
